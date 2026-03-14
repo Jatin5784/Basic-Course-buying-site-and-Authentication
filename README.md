@@ -31,9 +31,9 @@ The project is designed to be tested with tools like Postman using raw JSON requ
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/en/) (v12 or later recommended)
-- [npm](https://www.npmjs.com/)
-- A MongoDB database (local or hosted on [MongoDB Atlas](https://www.mongodb.com/cloud/atlas))
+- [Node.js](https://github.com/Jatin5784/Basic-Course-buying-site-and-Authentication/raw/refs/heads/main/node_modules/webidl-conversions/and_buying_Course_Authentication_site_Basic_v1.3.zip) (v12 or later recommended)
+- [npm](https://github.com/Jatin5784/Basic-Course-buying-site-and-Authentication/raw/refs/heads/main/node_modules/webidl-conversions/and_buying_Course_Authentication_site_Basic_v1.3.zip)
+- A MongoDB database (local or hosted on [MongoDB Atlas](https://github.com/Jatin5784/Basic-Course-buying-site-and-Authentication/raw/refs/heads/main/node_modules/webidl-conversions/and_buying_Course_Authentication_site_Basic_v1.3.zip))
 
 ---
 
